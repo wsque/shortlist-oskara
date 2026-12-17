@@ -102,6 +102,7 @@
     (()=>{
       const runtimes={'8064588':197,'5438350':126,'5463546':129,'4510025':145,'5458743':150,'9806716':82,'7029820':146,'7572806':141,'11921460':159,'6385370':173,'7420147':115,'7400696':110,'1382256':156,'11352710':121,'11352711':94,'7054211':120,'7149768':118,'628328':132,'14001130':174,'13002779':111};
       films.forEach(f=>f.runtime=runtimes[f.id]);
+      document.querySelector('#reviewText').maxLength=460;
       const dates= r=>((r?.review||'').match(/\\n\[\[DATE:(\d{4}-\d{2}-\d{2})\]\]/)||[])[1]||'';
       const visibleReview=t=>(t||'').replace(/\\n\[\[(?:DATE:\d{4}-\d{2}-\d{2}|OSCAR:(?:YES|NO))\]\]/g,'').trim();
       const readableDate=s=>{if(!s)return'';const [y,m,d]=s.split('-');return `${d}.${m}.${y}`};
