@@ -50,8 +50,8 @@
   <div class="toast" id="toast">Сохранено</div>
   <script>
     // Для общих оценок добавьте URL и publishable key Supabase в эти две строки.
-    const SUPABASE_URL = '';
-    const SUPABASE_KEY = '';
+    const SUPABASE_URL = 'https://hbygmwkadpbrzmctytde.supabase.co';
+    const SUPABASE_KEY = 'sb_publishable_IfcEQYojIVambQhbiTRPBA_qQExjM5n';
     const films = [
       ["All of a Sudden","Внезапно",8064588],["The Bride!","Невеста!",5438350],["Digger","Диггер",5463546],["Disclosure Day","День разоблачения",4510025],["Dune: Part Three","Дюна: Часть третья",5458743],["Fatherland","Отчество",9806716],["Fjord","Фьорд",7029820],["The Further Mis-Adventures of Cliff Booth","Новые похождения Клиффа Бута",7572806],["La Bola Negra","Чёрный шар",11921460],["The Odyssey","Одиссея",6385370],["Paper Tiger","Бумажный тигр",7420147],["Primetime","Прайм-тайм",7400696],["Project Hail Mary","Проект «Конец света»",1382256],["Queen at Sea","Королева у моря",11352710],["Rose","Роза",11352711],["Werwulf","Вервульф",7054211],["Wild Horse Nine","Дикая лошадь номер девять",7149768],["Wildwood","Ведьмин лес",628328],["You Can See Everything","Увидеть всё",14001130],["Your Mother Your Mother Your Mother","Твоя мать, твоя мать, твоя мать",13002779]
     ].map((f,i)=>({id:String(f[2]),original:f[0],title:f[1],order:i+1,kp:`https://www.kinopoisk.ru/film/${f[2]}/`,poster:`https://st.kp.yandex.net/images/film_iphone/iphone360_${f[2]}.jpg`}));
